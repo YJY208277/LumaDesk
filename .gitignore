@@ -1,0 +1,14 @@
+# Local Electron runtime / packaged app
+/release/
+/profile/
+/node_modules/
+
+# Portable build archives
+/LumaDesk-*.zip
+*.zip
+
+# Local misc
+.tmp/
+*.log
+.DS_Store
+Thumbs.db

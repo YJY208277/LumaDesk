@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN" data-page="dashboard">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self' data:; media-src 'self' blob:; connect-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'self'">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#1b2620">
+  <title>LumaDesk · 栖光学习台</title>
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <link rel="stylesheet" href="./src/styles/base.css">
+  <link rel="stylesheet" href="./src/styles/shell.css">
+  <link rel="stylesheet" href="./src/styles/pages.css">
+  <link rel="stylesheet" href="./src/styles/studio.css">
+</head>
+<body>
+  <div id="boot" class="boot-screen">
+    <div class="boot-mark" aria-hidden="true">
+      <svg viewBox="0 0 64 64">
+        <rect x="2" y="2" width="60" height="60" rx="18" fill="#27473a"/>
+        <circle cx="43" cy="21" r="9" fill="#f0dbab"/>
+        <path d="M2 46 L19 29 L31 41 L44 25 L62 45 V62 H2Z" fill="#7f9f87"/>
+        <path d="M2 54 L22 45 L39 55 L49 48 L62 55 V62 H2Z" fill="#eef0dd" opacity=".9"/>
+      </svg>
+    </div>
+    <div class="boot-name">LumaDesk</div>
+    <div class="boot-sub">正在整理今天的书桌…</div>
+  </div>
+  <div id="app"></div>
+  <div id="overlays"></div>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
